@@ -1,0 +1,95 @@
+Package: dna64.checksum-test
+Version: 1.0.0
+Section: tools
+Architecture: all
+Maintainer: DNA64 <4770097+DNA64@users.noreply.github.com>
+Installed-Size: 1
+Description: A package whose index entry has the wrong checksum
+ ipk-installer must refuse to install it. If it ever installs, the
+ checksum check is broken.
+Console: all
+Creator: DNA64
+Display-Name: Checksum test (must be refused)
+Filename: dna64.checksum-test_1.0.0_all.ipk
+License: MIT
+MD5Sum: 00000000000000000000000000000000
+SHA256sum: 0000000000000000000000000000000000000000000000000000000000000000
+Size: 832
+
+Package: dna64.hello
+Version: 1.0.0
+Section: tools
+Architecture: all
+Maintainer: DNA64 <4770097+DNA64@users.noreply.github.com>
+Installed-Size: 1
+Description: Prints a greeting
+ A tiny shell tool for trying ipk-installer. Its greeting is a
+ config file you can edit; upgrades keep your edit.
+Console: all
+Creator: DNA64
+Display-Name: Hello
+Filename: dna64.hello_1.0.0_all.ipk
+License: MIT
+MD5Sum: 49f86ba97523d23b5cbb7dc951879454
+SHA256sum: e4c3fdb3aeaec3af2c2c85d516434bff71a6d44eac6eb8a35baaf404a6895cd7
+Size: 920
+
+Package: dna64.notes-content
+Version: 1.0.0
+Depends: console-family-nes | console-family-snes | console-family-md
+Section: content
+Architecture: all
+Maintainer: DNA64 <4770097+DNA64@users.noreply.github.com>
+Installed-Size: 1
+Description: Content for dna64.notes
+ Data files that can live on a USB drive or SD card.
+Console: nes, snes, md
+Creator: DNA64
+Display-Name: Notes (content)
+Filename: dna64.notes-content_1.0.0_all.ipk
+License: MIT
+MD5Sum: f0839b064e28516bd3caad454a6088bb
+SHA256sum: b0bc174c1fa87c23194b2b645b1571e7493464eb912d33868ccf261dec099d74
+Size: 848
+
+Package: dna64.notes
+Version: 1.0.0
+Depends: console-family-nes | console-family-snes | console-family-md
+Recommends: dna64.notes-content (= 1.0.0)
+Section: tools
+Architecture: all
+Maintainer: DNA64 <4770097+DNA64@users.noreply.github.com>
+Installed-Size: 1
+Description: Reads pages of text from its content package
+ Shows how Data-Paths works: the pages become a separate content
+ package that goes on the drive when one is mounted, and the program
+ reads them through a link.
+Console: nes, snes, md
+Creator: DNA64
+Display-Name: Notes
+Filename: dna64.notes_1.0.0_all.ipk
+License: MIT
+MD5Sum: e8da516a692d1a1e2ea1f43981e418a8
+SHA256sum: 35eca952ba3da40958ae7035b38926415106eea30710d1f74bd8e9443cd92221
+Size: 1080
+
+Package: viral-dna.smw-ghost-house-theme
+Version: 0.2
+Depends: console-base (>= 0.2.0), console-family-snes
+Section: themes
+Architecture: all
+Maintainer: viral_dna (aka DNA64) <unknown@example.invalid>
+Installed-Size: 10628
+Description: SMW Ghost House Theme
+ This module is NOT compatible with the NES Classic
+ Converted from the snes_ghosthouse_theme.hmod hmod.
+Console: snes
+Covers: $CONSOLE_UI/resources/defaultscene.scn, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/pole01.png, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/pole02.png, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/pole03.png, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/pole04.png, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/wall.png, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/wall_far.png, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/wall_near.png, $CONSOLE_UI/resources/sounds/hvc/bgm_boot.wav, $CONSOLE_UI/resources/sounds/hvc/bgm_home.wav, $CONSOLE_UI/resources/sounds/hvc/se_sys_click_game.wav, $CONSOLE_UI/resources/sounds/hvc/se_sys_cursor.wav, $CONSOLE_UI/resources/sprites/packed.png, $CONSOLE_UI/resources/strings/eur_de/strings.lng, $CONSOLE_UI/resources/strings/eur_es/strings.lng, $CONSOLE_UI/resources/strings/eur_fr/strings.lng, $CONSOLE_UI/resources/strings/eur_it/strings.lng, $CONSOLE_UI/resources/strings/eur_nl/strings.lng, $CONSOLE_UI/resources/strings/eur_pt/strings.lng, $CONSOLE_UI/resources/strings/eur_ru/strings.lng, $CONSOLE_UI/resources/strings/jpn_ja/strings.lng, $CONSOLE_UI/resources/strings/usa_en/strings.lng
+Creator: viral_dna (aka DNA64)
+Display-Name: SMW Ghost House Theme
+Filename: viral-dna.smw-ghost-house-theme_0.2_all.ipk
+Homepage: https://youtu.be/jknUJOliOMo
+MD5Sum: 08cea9065bbfdb79eaf302644e4c1dad
+Restart: console
+SHA256sum: a06cd2df7f63864c8f93677b5cfaac43c276061fcb40103172fa31b50b1b304e
+Size: 8554846
