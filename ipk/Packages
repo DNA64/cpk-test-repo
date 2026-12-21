@@ -34,6 +34,24 @@ MD5Sum: 49f86ba97523d23b5cbb7dc951879454
 SHA256sum: e4c3fdb3aeaec3af2c2c85d516434bff71a6d44eac6eb8a35baaf404a6895cd7
 Size: 920
 
+Package: dna64.hello
+Version: 1.1.0
+Section: tools
+Architecture: all
+Maintainer: DNA64 <4770097+DNA64@users.noreply.github.com>
+Installed-Size: 1
+Description: Prints a greeting
+ A tiny shell tool for trying ipk-installer. Its greeting is a
+ config file you can edit; upgrades keep your edit.
+Console: all
+Creator: DNA64
+Display-Name: Hello
+Filename: dna64.hello_1.1.0_all.ipk
+License: MIT
+MD5Sum: ac71589bb771388e03f861269e42240a
+SHA256sum: 88d2047ce346c973ffddb58dd97fcd35598c498ffc73b161ea7e37800af82f7f
+Size: 946
+
 Package: dna64.notes-content
 Version: 1.0.0
 Depends: console-family-nes | console-family-snes | console-family-md
