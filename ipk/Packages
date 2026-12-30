@@ -10,7 +10,7 @@ Description: A package whose index entry has the wrong checksum
 Console: all
 Creator: DNA64
 Display-Name: Checksum test (must be refused)
-Filename: dna64.checksum-test_1.0.0_all.ipk
+Filename: dna64.checksum-test_1.0.0_all.cpkg
 License: MIT
 MD5Sum: 00000000000000000000000000000000
 SHA256sum: 0000000000000000000000000000000000000000000000000000000000000000
@@ -28,7 +28,7 @@ Description: Prints a greeting
 Console: all
 Creator: DNA64
 Display-Name: Hello
-Filename: dna64.hello_1.0.0_all.ipk
+Filename: dna64.hello_1.0.0_all.cpkg
 License: MIT
 MD5Sum: 49f86ba97523d23b5cbb7dc951879454
 SHA256sum: e4c3fdb3aeaec3af2c2c85d516434bff71a6d44eac6eb8a35baaf404a6895cd7
@@ -46,7 +46,7 @@ Description: Prints a greeting
 Console: all
 Creator: DNA64
 Display-Name: Hello
-Filename: dna64.hello_1.1.0_all.ipk
+Filename: dna64.hello_1.1.0_all.cpkg
 License: MIT
 MD5Sum: ac71589bb771388e03f861269e42240a
 SHA256sum: 88d2047ce346c973ffddb58dd97fcd35598c498ffc73b161ea7e37800af82f7f
@@ -64,7 +64,7 @@ Description: Content for dna64.notes
 Console: nes, snes, md
 Creator: DNA64
 Display-Name: Notes (content)
-Filename: dna64.notes-content_1.0.0_all.ipk
+Filename: dna64.notes-content_1.0.0_all.cpkg
 License: MIT
 MD5Sum: f0839b064e28516bd3caad454a6088bb
 SHA256sum: b0bc174c1fa87c23194b2b645b1571e7493464eb912d33868ccf261dec099d74
@@ -85,29 +85,51 @@ Description: Reads pages of text from its content package
 Console: nes, snes, md
 Creator: DNA64
 Display-Name: Notes
-Filename: dna64.notes_1.0.0_all.ipk
+Filename: dna64.notes_1.0.0_all.cpkg
 License: MIT
 MD5Sum: e8da516a692d1a1e2ea1f43981e418a8
 SHA256sum: 35eca952ba3da40958ae7035b38926415106eea30710d1f74bd8e9443cd92221
 Size: 1080
 
-Package: viral-dna.smw-ghost-house-theme
-Version: 0.2
-Depends: console-base (>= 0.2.0), console-family-snes
-Section: themes
-Architecture: all
-Maintainer: viral_dna (aka DNA64) <unknown@example.invalid>
-Installed-Size: 10628
-Description: SMW Ghost House Theme
- This module is NOT compatible with the NES Classic
- Converted from the snes_ghosthouse_theme.hmod hmod.
-Console: snes
-Covers: $CONSOLE_UI/resources/defaultscene.scn, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/pole01.png, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/pole02.png, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/pole03.png, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/pole04.png, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/wall.png, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/wall_far.png, $CONSOLE_UI/resources/layout/asset/sprite/wallpaper/wall_near.png, $CONSOLE_UI/resources/sounds/hvc/bgm_boot.wav, $CONSOLE_UI/resources/sounds/hvc/bgm_home.wav, $CONSOLE_UI/resources/sounds/hvc/se_sys_click_game.wav, $CONSOLE_UI/resources/sounds/hvc/se_sys_cursor.wav, $CONSOLE_UI/resources/sprites/packed.png, $CONSOLE_UI/resources/strings/eur_de/strings.lng, $CONSOLE_UI/resources/strings/eur_es/strings.lng, $CONSOLE_UI/resources/strings/eur_fr/strings.lng, $CONSOLE_UI/resources/strings/eur_it/strings.lng, $CONSOLE_UI/resources/strings/eur_nl/strings.lng, $CONSOLE_UI/resources/strings/eur_pt/strings.lng, $CONSOLE_UI/resources/strings/eur_ru/strings.lng, $CONSOLE_UI/resources/strings/jpn_ja/strings.lng, $CONSOLE_UI/resources/strings/usa_en/strings.lng
-Creator: viral_dna (aka DNA64)
-Display-Name: SMW Ghost House Theme
-Filename: viral-dna.smw-ghost-house-theme_0.2_all.ipk
-Homepage: https://youtu.be/jknUJOliOMo
-MD5Sum: 08cea9065bbfdb79eaf302644e4c1dad
-Restart: console
-SHA256sum: a06cd2df7f63864c8f93677b5cfaac43c276061fcb40103172fa31b50b1b304e
-Size: 8554846
+Package: madmonkey.wpa-supplicant
+Version: 1.0.0
+Section: system
+Architecture: classic-armv7
+Maintainer: DNA64 <https://classicmods.net/>
+Installed-Size: 890
+Description: WPA Supplicant
+ Copyright (c) 2003-2016, Jouni Malinen <j@w1.fi> and contributors All
+ Rights Reserved.
+ Converted from the wpa-supplicant.hmod hmod.
+Console: all
+Creator: madmonkey
+Display-Name: WPA Supplicant
+Filename: madmonkey.wpa-supplicant_1.0.0_classic-armv7.cpkg
+Homepage: http://winpcap.polito.it/
+License: BSD-3-Clause
+MD5Sum: 8de8a257ec80ed9678fecaeace5baecc
+Restart: none
+SHA256sum: f49f204885aa7f07a25bdf72f13ba928723c56d9ab13087a278d1dd6e206f226
+Size: 899860
+
+Package: madmonkey.wpa-supplicant
+Version: 1.0.1
+Section: system
+Architecture: classic-armv7
+Maintainer: DNA64 <https://classicmods.net/>
+Installed-Size: 892
+Description: WPA Supplicant
+ Copyright (c) 2003-2016, Jouni Malinen <j@w1.fi> and contributors All
+ Rights Reserved.
+ Converted from the wpa-supplicant.hmod hmod.
+ Wi-Fi setup script by viral_dna (DNA64).
+Console: all
+Creator: madmonkey
+Display-Name: WPA Supplicant
+Filename: madmonkey.wpa-supplicant_1.0.1_classic-armv7.cpkg
+Homepage: https://w1.fi/wpa_supplicant/
+License: BSD-3-Clause
+MD5Sum: 3085e159c50576de2ba3c30fae93636a
+Restart: none
+SHA256sum: cc3ea33bae639ccf3270feb7304bb50652407d30c00a759463db4c2dc23995bd
+Size: 901636
