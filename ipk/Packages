@@ -113,7 +113,7 @@ SHA256sum: f49f204885aa7f07a25bdf72f13ba928723c56d9ab13087a278d1dd6e206f226
 Size: 899860
 
 Package: madmonkey.wpa-supplicant
-Version: 1.0.1
+Version: 1.0.3
 Section: system
 Architecture: classic-armv7
 Maintainer: DNA64 <https://classicmods.net/>
@@ -122,14 +122,14 @@ Description: WPA Supplicant
  Copyright (c) 2003-2016, Jouni Malinen <j@w1.fi> and contributors All
  Rights Reserved.
  Converted from the wpa-supplicant.hmod hmod.
- Wi-Fi setup script by viral_dna (DNA64).
+ Fix for spaces in the SSID (wifi-wpa-setup) by viral_dna.
 Console: all
 Creator: madmonkey
 Display-Name: WPA Supplicant
-Filename: madmonkey.wpa-supplicant_1.0.1_classic-armv7.cpkg
+Filename: madmonkey.wpa-supplicant_1.0.3_classic-armv7.cpkg
 Homepage: https://w1.fi/wpa_supplicant/
 License: BSD-3-Clause
-MD5Sum: 3085e159c50576de2ba3c30fae93636a
+MD5Sum: acf562852158b34bff2805a83ec262a9
 Restart: none
-SHA256sum: cc3ea33bae639ccf3270feb7304bb50652407d30c00a759463db4c2dc23995bd
-Size: 901636
+SHA256sum: 276b9aa72c084fea2d752a916f9b9eabc116fc27d1b5d0ac06639f6131679cc2
+Size: 901834
